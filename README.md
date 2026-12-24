@@ -26,7 +26,7 @@ zōna starts from those questions, not from the ordinance's structure. It answer
 
 - **Shows the typical change.** It leads with the change most lots see, for example "+3 ft, about the height of a kitchen counter", and highlights the smaller set of lots that change a lot more.
 - **Starts from your life, not the code.** Residents pick "A parent is moving in with me" or "I want to open a café", and zōna turns that into the zoning question underneath it.
-- **Answers "Where can I…" with real counts.** For example, "Add a small second home: 2,632 lots", split by who says yes.
+- **Answers "Where can I…" with real counts.** For example, "Add a small second home: up to 2,156 lots", split by who says yes.
 - **Says who decides.** Every answer is one of four: *Yes* (staff issue a permit), *Yes, after a hearing* (a hearing board or the governing body), *No*, or *Not decided yet*.
 - **Looks like your town.** The map sits on an aerial photo with street names, so people find their own block without learning a new kind of map. A plain background with drawn streets and shaded hills is one tap away.
 - **Shows a lot as a model.** Every lot in town opens as a small 3D model. On a house lot, tap "Backyard cottage", "Duplex" or "Fourplex" to see what could fit inside the draft's yard lines and height limit, with homes counted as front doors. Other districts offer townhomes, apartment buildings, and downtown buildings with the bonus floors an owner can earn drawn see-through on top. Where the lot's shape or the draft's text gives us too little to draw, the model shows the lot as it is today and says why. The model stands on the real aerial photo of that yard. See [how the lot view works](docs/lot-view.md).

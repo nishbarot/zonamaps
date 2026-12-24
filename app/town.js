@@ -28,12 +28,15 @@ var TOWN={
     cu:['https://statecollegepa.us/201/Conditional-Use-Permit','Conditional use permits'],
     zhb:['https://www.statecollegepa.us/518/Zoning-Hearing-Board','Zoning Hearing Board'],
     zo:['https://statecollegepa.us/225/New-Zoning-Ordinance','New zoning ordinance page'],
-    code:['https://ecode360.com/32909719','Today\'s zoning ordinance']
+    code:['https://ecode360.com/32909719','Today\'s zoning ordinance'],
+    draftD:['https://www.statecollegepa.us/225/New-Zoning-Ordinance','Draft Part D, section D.3.4(a)'],
+    agendas:['https://www.statecollegepa.us/606/Borough-Council-Agendas-Minutes','Council agendas'],
+    pending:['https://www.courtlistener.com/opinion/2281170/boron-oil-co-v-kimple/','Pennsylvania court case on pending zoning changes']
   },
 
   // "The catch" notes on a Where can I page, by use. Each note is [text, link key].
   catches:{
-    adu:[['Under the draft, a new small second home must be deed-restricted: no college student renters and no short-term rentals.','memo'],['Whether adding one raises your property tax assessment is not decided yet.','meet']],
+    adu:[['The draft allows one only with a one-family house, on a lot as wide as its district requires.','draftD'],['Under the draft, a new small second home must be deed-restricted: no college student renters and no short-term rentals.','memo'],['Whether adding one raises your property tax assessment is not decided yet.','meet']],
     two_to_four:[['In Residence 2, a triplex or fourplex needs a lot of at least 10,000 sq ft and must be deed-restricted against college students and short-term rentals (draft C.3.3, note 1).','memo']],
     restaurant:[['Turning a store into a restaurant can change how much parking you need. Check the draft parking table (Part E).','zo']]
   },
@@ -49,7 +52,7 @@ var TOWN={
   // One without a use shows its cards: c is may, no or ud (not decided yet); t is the answer.
   // Notes are [text, link key or a citation written out].
   events:[
-    {k:'mom',t:'A parent is moving in with me',use:'adu',intro:'A small second home on your lot, like a backyard cottage or a basement apartment, is called an accessory dwelling unit (ADU). The draft allows them on most lots.'},
+    {k:'mom',t:'A parent is moving in with me',use:'adu',intro:'A small second home on your lot, like a backyard cottage or a basement apartment, is called an accessory dwelling unit (ADU). The draft allows one on a lot with a one-family house in most neighborhoods.'},
     {k:'friends',t:'I want to rent with friends',cards:[
       {c:'ud',roommate:true},
       {c:'no',q:'Can we rent a new small second home (ADU)?',t:'No, not to college students',w:'The draft does not allow a new small second home to be rented to college students.',src:'memo'}],
@@ -85,14 +88,46 @@ var TOWN={
     {s:'done',t:'Second draft released',d:'June 2026'},
     {s:'now',t:'Council changes and a third draft',d:'Council\'s Sept 10, 2026 memo lists changes. A third draft is expected.'},
     {t:'Planning commission and Centre County reviews',d:'The county gets up to 45 days.'},
-    {t:'Council public hearing',d:'Tentatively early 2027. Anyone can speak.'},
-    {t:'Council vote',d:'Nothing changes until Council votes.'}
+    {t:'Council public hearing',d:'Listed for May 12, 2027 at 7 pm. The date can change. Anyone can speak.'},
+    {t:'Council vote',d:'Today\'s rules stay in place until Council adopts new ones. But Pennsylvania courts have let towns refuse some permits because of a pending change, so ask the Borough before you plan a project.'}
   ],
-  comment:{note:'Comment any time by email. Comments are posted publicly, so name the section you mean.',email:'zonestatecollege@statecollegepa.us',links:['memo','zo']},
+  // Meetings about the draft. next is [date, time, what]; past is [label, recording].
+  meetings:{
+    note:'These are the dates marked for zoning in the 2027 schedule Council was given on December 21, 2026. Dates can change, so check the agenda first.',link:'agendas',
+    next:[
+      ['2027-01-04','7 pm','Council meeting'],
+      ['2027-01-11','7 pm','Council meeting and work session'],
+      ['2027-01-27','7 pm','Council work session'],
+      ['2027-01-29','noon','Council work session'],
+      ['2027-02-01','7 pm','Council meeting'],
+      ['2027-02-08','7 pm','Council meeting and work session'],
+      ['2027-02-17','7 pm','Council work session'],
+      ['2027-03-01','7 pm','Council meeting, zoning if needed'],
+      ['2027-04-07','7 pm','Council meeting'],
+      ['2027-05-12','7 pm','Public hearing on zoning']
+    ],
+    past:[
+      ['Sept 9, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1044982'],
+      ['Aug 31, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1043529'],
+      ['Aug 27, 2026, downtown and commercial districts','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1042943'],
+      ['Aug 17, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1040904'],
+      ['Aug 12, 2026, State College South, Tusseyview, Nittany Hills East and Penfield','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1040433'],
+      ['Aug 10, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1039862'],
+      ['Aug 5, 2026, Holmes-Foster, Greentree and Orchard Park','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1039140'],
+      ['Aug 3, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1038620'],
+      ['July 22, 2026, College Heights','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1036835'],
+      ['July 20, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1036143'],
+      ['July 15, 2026, Highlands and Vallamont','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1035416'],
+      ['June 15, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1030587'],
+      ['June 8, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1027669'],
+      ['June 1, 2026, Council','https://videoplayer.telvue.com/player/GNduNoua2rBThhw6N4PRP9OCSPf6B2ru/media/1026150']
+    ]
+  },
+  comment:{note:'Comment any time by email. Comments are posted publicly, so name the section you mean.',email:'zonestatecollege@statecollegepa.us',links:['memo','zo','pending']},
 
   // Bottom of every page.
   footer:{
-    statusHtml:'<b>Second draft from June 2026, still under review.</b> A third draft is expected, and the Council public hearing is tentatively set for early 2027.',
+    statusHtml:'<b>Second draft from June 2026, still under review.</b> A third draft is expected, and the Council public hearing is listed for May 12, 2027.',
     legal:'This is not legal advice. The Borough Planning and Zoning Department decides what applies to a lot.',
   },
 
@@ -122,6 +157,7 @@ var TOWN={
       ['gap','Rule','<b>Answers.</b> "Yes" means the draft use table lists the use as permitted, so Borough staff sign off with a permit. "Yes, after a hearing" means a special exception (the Zoning Hearing Board decides) or a conditional use (Borough Council decides). "No" means the draft does not list it for that district. "Not decided yet" marks rules Council is still changing. Setbacks, lot coverage, density and overlays also apply and are not applied here. Today\'s uses are not loaded as a table, so answers cover the draft only.'],
       ['gap','Flag','<b>Next to a district line.</b> A lot that touches a lot in a different draft district gets a warning, because the draft shapes were traced from a PDF and the lot may belong to the neighbor.'],
       ['gap','Partial','<b>Street addresses.</b> Joined from the Borough\'s tax parcel layer, so 3,088 of 3,125 parcels have one. Parcels outside the Borough have none.'],
+      ['gap','Partial','<b>Which lots have a home.</b> From the land-use type in the Borough\'s tax parcel layer, read in December 2026. It lists "Residential" without saying whether that is a one-family house or a duplex, so the count for a small second home is a ceiling. The count does not check lot width. The lot model does, where it can be drawn.'],
       ['gap','Partial','<b>Aerial photos and street names.</b> The background photo comes from the U.S. Geological Survey when zoomed out and from Pennsylvania\'s statewide aerial photos (PEMA, served by PASDA) up close. The close-up photos were taken between 2018 and 2020, so newer buildings are missing. They load live from those public servers and can take a few seconds. Street names come from OpenStreetMap. The photo is a backdrop only: no answer is read from it.'],
       ['gap','Partial','<b>Buildings.</b> Footprints come from Microsoft\'s 2019 US building dataset, so recent demolition or construction is missing.'],
       ['no','Missing','<b>Building heights.</b> Existing buildings are drawn low. Existing-versus-allowed comparisons are footprint only.'],

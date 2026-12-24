@@ -14,6 +14,7 @@ P.features.forEach(f=>{n.lots++;const pr=f.properties,D=R.draft[pr.draft]||{},L=
   if(!m.ok){whyN[m.why]=(whyN[m.why]||0)+1;d.none++;return;}
   n.ok++;if(m.plain){n.plain++;d.plain++;plainN[m.why]=(plainN[m.why]||0)+1;}else{n.full++;d.full++;}
   most[m.most]=(most[m.most]||0)+1;if(m.corner)kinds.corner++;if(m.through)kinds.through++;if(m.outside)kinds.outside++;
+  if(!pr.home&&m.choices.some(c=>c.k==='adu')){console.error(pr.id+' offers a second home with no house on record');process.exit(1);}
   m.choices.forEach(c=>{const k=(m.plain?'plain ':'')+c.k+':'+c.state+(c.tight?'(no room)':'');st[k]=(st[k]||0)+1;
     /* an example must sit inside the yard lines it was drawn for */
     if(c.ex&&c.build&&c.listed!==false&&c.state!=='no'){const q=c.ex;if(!(q.u1>q.u0&&q.v1>q.v0)||[[q.u0,q.v0],[q.u1,q.v0],[q.u1,q.v1],[q.u0,q.v1]].some(p=>!inside(p,c.build))){bad++;if(bad<6)console.log('example outside the buildable area:',pr.id,c.k);}}});
