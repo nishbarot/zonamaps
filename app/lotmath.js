@@ -191,7 +191,7 @@ function analyse(ix,id,R,uses){
   if(plain){
     /* no yard lines: the district's choices are listed, with what can be said without drawing them */
     out.plain=true;out.why=plain.code;out.text=plain.text;
-    if(T)ORDER.forEach(function(k){var t=T[k];if(!t)return;if(k==='adu'&&!main)return;if(k==='house'&&main)return;
+    if(T)ORDER.forEach(function(k){var t=T[k];if(!t)return;if(k==='adu'&&(!main||!pr.home))return;if(k==='house'&&main)return;
       var v=useV(k,t);if(!v){choices.push({k:k,state:'no',listed:false});return;}
       var ac=areaCheck(t),c={k:k,via:v,checks:ac?[ac]:[],state:ac&&ac.state==='short'?'no':'nd',nodraw:true};choices.push(c);});
     (T&&R.not_here||[]).forEach(function(k){choices.push({k:k,state:'no',listed:false});});
@@ -269,7 +269,7 @@ function analyse(ix,id,R,uses){
 
   ORDER.forEach(function(k){
     var t=T[k];if(!t)return;
-    if(k==='adu'&&(!main||!house))return;
+    if(k==='adu'&&(!main||!house||!pr.home))return;
     if(k==='house'&&main)return;
     var v=useV(k,t);if(!v){choices.push({k:k,state:'no',listed:false});return;}
     var F=frameOf(k==='adu'?house:t),c;if(!first)first=F;
